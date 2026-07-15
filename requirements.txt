@@ -1,0 +1,6 @@
+streamlit==1.59.2
+altair==6.2.2
+pandas
+plotly
+numpy
+openpyxl

@@ -1,0 +1,12 @@
+.venv
+venv
+__pycache__
+*.pyc
+.git
+.github
+.env
+.env.*
+.streamlit/secrets.toml
+data/private
+exports
+.DS_Store
